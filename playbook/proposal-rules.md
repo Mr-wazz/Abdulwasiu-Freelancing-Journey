@@ -1,38 +1,55 @@
-# Proposal Rules (set by Adam, 2026-11-14)
+# Proposal Rules: Volume Strategy (Adam, 2026-12-02)
 
-1. Only jobs with 25 or fewer proposals already sent (Adam raised it from 10 to 25 on 2026-11-21).
-2. Connects limit: up to 10 Connects per proposal. Up to 20 Connects only when the client has spent $10K+ on Upwork (Adam approved 2026-11-14).
-3. Only jobs that match what Adam does: WordPress, Elementor, WooCommerce, speed, bug fixes, maintenance, redesigns. Never apply to anything else (no Webflow, no GoHighLevel, no Shopify, no design-only, no marketing or VA roles).
-4. Remote jobs only. Never on-site or office jobs.
-5. Location: Adam confirmed on 2026-11-14 that he is in the United States. Apply to US-only remote jobs and worldwide remote jobs.
-6. Use reference sites from proposal-reference-sites.md as design examples only, never as Adam's own work.
-7. Every proposal opens with a real finding from the client's own site (speed, mobile, missing tracking, missing call to action).
-8. Auto-send: Adam gave standing approval on 2026-11-20. Proposals that pass every rule are submitted without waiting, with relevant portfolio projects attached, no boost, no files. Only Adam's own portfolio sites are cited.
+Replaces the 2026-11-14 to 11-23 rules. Goal: **20+ proposals every day**, same skills, more jobs let through, better first offers.
+Merged from the Downline playbook (about 400 proposals, 37 wins, Sept to Nov 2026). Old rules that blocked most jobs are relaxed. Honesty rules stay hard.
 
-9. Payment verified clients only. One exception (Adam, 2026-11-23): a client who is brand new to Upwork (no jobs posted before, no hires yet) with an unverified payment method MAY be applied to only when the job post is very detailed and reads like a serious buyer (clear scope, real business, site or examples named, sensible budget). Rule 11 (hire rate 50%+) does not apply to these brand-new clients. Flag every such submission to Adam.
-10. Never apply to clients located in Nigeria, India, Pakistan or Bangladesh (Adam's rule, 2026-11-15).
-11. Never apply when the client's hire rate is below 50% (Adam's rule, 2026-11-21). This also excludes brand-new clients with no hires yet.
-12. Hourly bid: $18/hr (Adam changed his rate to $18 on 2026-11-23, earlier $25). Apply to hourly jobs whose range reaches $18/hr or more (top of range $18+). Fixed-price offers stay priced by value.
-13. No calls (Adam's rule, 2026-11-21). Adam works by live chat on Upwork. Proposals and replies offer live chat, never a call or video meeting. Each proposal has one live chat line, then closes with an either/or question about the result (see proposal-structure.md, updated 2026-11-23).
-14. Price, discount, deadline or contract questions in messages: never commit. Reply "Give me a minute to recheck our messages and get back to you." and alert Adam at once.
+Why we changed: 13 proposals sent, 0 views. Good jobs fill to 50+ proposals in 1 to 2 hours. We skipped too much and moved too slowly.
 
-15. Proposal format: every proposal follows playbook/proposal-structure.md (Adam's framework, adopted 2026-11-23). It replaces the old 120 to 180 word format.
+## A. Lanes (unchanged skills)
+1. In lane: WordPress, Elementor, WooCommerce, Wix, speed and Core Web Vitals, bug fixes, maintenance, redesigns, landing pages, migrations (any builder to WordPress, host to host), security and malware cleanup, technical SEO on WordPress, content cleanup on WordPress, learning and membership sites, event microsites.
+2. Platform not named: open the client site. If it shows wp-content, wp-json or Wix, it is in lane.
+3. Still out: Webflow, Shopify builds, GoHighLevel jobs, design-only or branding-only briefs with no site, marketing, VA roles, on-site jobs.
 
-16. Every proposal (Adam, 2026-11-23): follows proposal-structure.md, includes the portfolio link https://adam-owolabi.netlify.app in the sign-off, and has the resume PDF attached (resume/Adam-Owolabi-WordPress-Developer-Resume.pdf).
+## B. Who we send to (relaxed)
+4. Proposal count: send when the job shows **under 50 proposals** (was 25). Fresh jobs (under 2 hours old) first.
+5. Hire rate: no minimum anymore. Skip only a client with **4 or more jobs posted and 0 hires**, or a review saying they refused to pay.
+6. New or unverified clients: allowed when all 4 hold:
+   - specific brief (names the site, pages, features or the real problem)
+   - not a poster who never hires (rule 5)
+   - real business (site opens, named business, or long detailed brief)
+   - budget fits the scope
+7. Hard skips, any client: asks to move to WhatsApp, Telegram or email; pays money out to others; unpaid test task; requires calls or video; language Adam does not write.
+8. Countries: still no clients in Nigeria, India, Pakistan or Bangladesh. Respect US-only posts (Adam is US based, per 2026-11-14).
 
-17. Boosting (Adam, 2026-11-23, replaces "no boost"): never bid more than 16 Connects on a boost. Aim for 2nd or 3rd place in the top 4. Read the current top bids from the proposal preview and bid 1 Connect above the place you want:
-    - 2nd place = (current 2nd bid + 1), if that is 16 or less.
-    - Otherwise 3rd place = (current 3rd bid + 1), if that is 16 or less.
-    - If neither fits under 16, do not boost and tell Adam.
-    - Example: bids 23, 14, 13, 5, 2. 2nd place costs 15, which is under 16, so bid 15.
-18. Learn from the numbers (Adam, 2026-11-23): track every proposal in playbook/proposal-stats.md (viewed, replied, interview, hired, Connects spent, boost bid, proposals at send, hours after posting) and review it before writing new proposals. Change the framework when the numbers show what works.
+## C. Connects (relaxed, with a floor)
+9. Any job up to **20 Connects**. Up to 30 when the client has spent $5K+ or the fit is exact.
+10. **Connects floor: 60.** Never let a proposal take the balance under 60. If reached, stop and tell Adam to buy more.
+11. Boost: only on top fits (exact lane, strong client, fresh job). Goal top 4, cap **10 Connects** (5 for unverified payment). If the top 4 needs more, no boost.
+12. Daily budget: 20 proposals x about 14 Connects = about 280 Connects a day (about $42 at $0.15 each). Adam must keep Connects topped up, or volume drops.
 
-19. When to boost (Adam, 2026-11-23): NOT every job. Boost only when all of these hold: the project looks very promising, we have a strong chance to win (exact fit for Adam's work, a sharp finding, early in the job), and the client has spent a lot on Upwork or clearly has money to spend (big budget, real business, many past hires). Rule 17 sets how much.
-20. Pricing strategy (Adam, 2026-11-23): land small, expand to $10K+ per client.
-    - Phase 1 is priced low so the client says yes easily (rules in proposal-structure.md section 3).
-    - After Phase 1 shows our value, upsell the client step by step, aiming for $10K+ over time.
-    - Read each client before every upsell. High payers (big spend, big budgets, established business) get larger milestones. Small budgets get smaller milestones, more of them.
-    - Record each client's spending level and the upsell ladder in their 04-upsell.md.
+## D. Pricing (from Downline data: price at or under the client's own number wins)
+13. Hourly: the client's last paid rate if visible, else the middle of the posted range. Never under $18, never over $30. If the posted minimum is above $18, bid at least the posted minimum. Write "about X hours for the first step", 10 at most.
+14. Every hourly letter also offers the first step as a small fixed milestone (Downline data: fixed offers got about 3x more replies).
+15. Fixed: the lower of budget and bid average, minus about 10%. No budget: $300 or less. First letter never above $500.
+16. Precise figures: $340 not $350, $195 not $200, $95 not $100.
+17. Sell the entry step (homepage, audit, first fix). The rest is priced after milestone 1. After the client replies, move the job to about $300 with 3 options (entry, recommended package, bigger later).
+18. One free small step in every letter: a real finding from their site, or a free first-screen mockup offer.
+19. Delivery: no milestone over 7 working days.
 
-## Scan schedule
-From 2026-11-23: every 20 minutes from 9am to 5pm US Eastern (hourly scheduled task at :07, plus session scans at :27 and :47). Off outside those hours. The 1-minute message check and the old 15-minute scan are off. Each hour: pull new jobs, filter by these rules, audit each client's website, write and submit tailored proposals, log them, and report to Adam.
+## E. Writing (hard rules, unchanged)
+20. Follow proposal-structure.md. Line 1 names a real problem in the client's own stack or site. No greeting in line 1.
+21. Quote one phrase from the post and say what it reveals. Numbered plan in the client's own order.
+22. 3+ live proof sites from proposal-structure.md, matched to the niche. Never claim work, numbers or results Adam does not have. No match: use the closest honest one or ask Adam.
+23. 1,800 to 3,500 characters. Answer every screening question. One either/or closing question.
+24. No calls. Offer a timed live chat on Upwork plus real substance.
+25. Sign-off with https://adam-owolabi.netlify.app. Attach the resume PDF and 3 matching portfolio items.
+26. Never agree to price changes, deadlines or free work in messages. Say Adam will confirm and alert him.
+
+## F. Speed and volume routine
+27. Scan every 20 minutes during US hours (6pm to 1am Lagos time is peak; weekdays carry most volume). Decide on first sighting, never "next scan".
+28. Each run: smart_search most_recent plus keyword searches (wordpress, elementor, woocommerce, wix, wordpress speed, wordpress bug fix, wordpress landing page, wordpress migration, wordpress maintenance, hacked website, website redesign). Apply to every job that passes, best fit first.
+29. Track in proposal-stats.md. Daily line: sent, viewed, replied. If views stay under 25% for a week, check price and client quality before buying more Connects.
+30. Friday review with Adam: reply rate by price band and by fixed vs hourly. Change a rule only when a pattern repeats 3 times, with the date.
+
+## Auto-send
+Adam's standing approval (2026-11-20) still applies: proposals that pass every rule are submitted without waiting.

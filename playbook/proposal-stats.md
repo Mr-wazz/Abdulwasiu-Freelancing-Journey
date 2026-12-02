@@ -28,3 +28,5 @@
 - 2026-11-24: "Master Website Design" went from 3 proposals to 50+ and boost bids up to 172 Connects within 2 hours. Jobs we pass on in one scan are usually out of reach by the next one, so decide on the first sighting.
 
 | 2026-12-02 | Acupuncture clinic redesign | US, $2.3K spent | $18/hr | 10-15 | 0.2 | 20 | 0 (4th needed 11) | | | | |
+| 2026-12-02 | Wix landscaping one-page | US, new, unverified | $125 | 5-10 | 0.5 | 9 | 2 | | | | |
+| 2026-12-02 | Wix multilingual setup | US, 140 hires | $20 | <5 | 0.3 | 11 | 3 | | | | |

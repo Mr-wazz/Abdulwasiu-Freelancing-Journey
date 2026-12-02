@@ -127,3 +127,21 @@
 - Proof: onemedical.com, spacecph.dk, keerahbeauty.com.
 - Skipped this scan: WRTP nonprofit (Wisconsin only), Longevity Gazette ($300 for a full membership build, honest hours far over 3x budget), Figma WooCommerce (brief does not match title), Wix GTM consent (not Adam's skill).
 - Status: Submitted.
+
+## 2026-12-02: Wix Website for Landscaping Businesses (US, Fresno)
+- Job: https://www.upwork.com/jobs/~022128196305398497938 (proposal id 2128204846864023553)
+- Client: US, brand new, payment not verified. Specific brief (agency reselling Wix sites to local trades). Sent under the new-client rule.
+- Proposals at send: 5 to 10. Connects: 9. Boost: 2 (open top-4 slot).
+- Bid: $125 fixed (budget $150, average $143). 3 working days.
+- Opening: the quote form alert goes to the Wix account login email by default.
+- Proof: hmbautorepair.com, westsidedetail.com, 603mtech.com (Wix, local services).
+- Status: Submitted.
+
+## 2026-12-02: Wix Expert for Additions and Updates (US, DC)
+- Job: https://www.upwork.com/jobs/~022128201845130359383 (proposal id 2128213498051534849)
+- Client: US, 140 hires, 89% hire rate, 4.97, payment verified. Repeat buyer, future Wix work promised.
+- Proposals at send: under 5. Connects: 11. Boost: 3.
+- Bid: $20 fixed (budget $20) for Wix Multilingual setup only; two new sections priced after.
+- Opening: set up the two new sections before turning on languages, or pay twice.
+- Proof: 603mtech.com, westsidedetail.com, themeadowsstirling.com.
+- Status: Submitted.

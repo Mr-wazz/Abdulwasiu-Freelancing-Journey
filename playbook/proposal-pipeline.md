@@ -117,3 +117,13 @@
 - Proof: shanmugavel-bookuniverse.vercel.app (digital bookstore), keerahbeauty.com, beautymartng.com.
 - Upsell path: Phase 2 custom covers, Phase 3 growth features, monthly care plan.
 - Status: Submitted.
+
+## 2026-12-02: WordPress Website Redesign for Acupuncture Clinic (US, NY)
+- Job: https://www.upwork.com/jobs/~022128198116587041367 (proposal id 2128199539705372673)
+- Client: US, $2,337 spent, 92% hire rate (11 of 12), 5.0 from 9 reviews, payment verified. Past jobs: booking link integration, page update and forms.
+- First proposal under the Volume Strategy (2026-12-02). Proposals at send: 10 to 15, posted about 10 minutes earlier. Connects: 20. No boost (4th place needed 11, cap 10).
+- Bid: $18/hr (range $12 to $25, bid average $17.20). First step: homepage plus global style, about 10 hours, or $175 fixed.
+- Opening line: "Most clinic redesigns that keep the same theme and builder still lose bookings..."
+- Proof: onemedical.com, spacecph.dk, keerahbeauty.com.
+- Skipped this scan: WRTP nonprofit (Wisconsin only), Longevity Gazette ($300 for a full membership build, honest hours far over 3x budget), Figma WooCommerce (brief does not match title), Wix GTM consent (not Adam's skill).
+- Status: Submitted.

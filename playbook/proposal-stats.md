@@ -26,3 +26,5 @@
 - 2026-11-24: the automotive job went from 0 to about 29 proposals and boost bids of 51 to 65 Connects within 30 minutes. Fresh jobs from clients with a 100% hire rate attract heavy boosting fast.
 
 - 2026-11-24: "Master Website Design" went from 3 proposals to 50+ and boost bids up to 172 Connects within 2 hours. Jobs we pass on in one scan are usually out of reach by the next one, so decide on the first sighting.
+
+| 2026-12-02 | Acupuncture clinic redesign | US, $2.3K spent | $18/hr | 10-15 | 0.2 | 20 | 0 (4th needed 11) | | | | |

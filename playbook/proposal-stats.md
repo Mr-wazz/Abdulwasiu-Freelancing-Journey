@@ -39,3 +39,4 @@
 - 2026-12-03: +1 sent (InvincibleBrain, $485, 23 Connects). Balance about 185.
 - 2026-12-03: +1 sent (Prime Electrics, $270, 16 Connects). Balance about 174.
 - 2026-12-03: +1 sent (Black Girls Govern, $40/hr, 13 Connects). Skipped SethMax (Zoom training required). Balance about 188.
+- 2026-12-03: +1 sent (Leon Development, 8 Connects). Balance about 183.

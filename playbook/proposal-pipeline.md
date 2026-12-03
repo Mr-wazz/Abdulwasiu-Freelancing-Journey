@@ -165,3 +165,4 @@ Sent:
 Skipped: baseball site and Clio integration (both require Zoom/video calls), education SEO fixes (max $15/hr under floor), AWS code retrieval and AWS advisor (not lane), GHL blocking (not lane), Brazil ongoing dev (unverified, generic), design-only UX jobs, everything at 50+ proposals.
 
 - 2026-12-03 | Website Developer Needed (InvincibleBrain.com, brain health brand, US VA) | job 2128319047654048960 | $485 fixed Phase 1 (Figma homepage + direction) | 18 Connects + 5 boost | 11 proposals at send | Proof: One Medical, Keerah Beauty, Space CPH | Pending
+- 2026-12-03 | I want to upgrade and improve my website (Prime Electrics, UK electrical certs) | job 2128327270077020914 | $270 fixed (competitor report + fixes) | 13 Connects + 3 boost (1st) | 0 proposals at send | Pending

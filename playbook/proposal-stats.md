@@ -37,3 +37,4 @@
 | 2026-12-03 | Cognitive Wealth assessments | US, new | $20/hr | 40 | 2.5 | 19 | 0 | | | | |
 
 - 2026-12-03: +1 sent (InvincibleBrain, $485, 23 Connects). Balance about 185.
+- 2026-12-03: +1 sent (Prime Electrics, $270, 16 Connects). Balance about 174.

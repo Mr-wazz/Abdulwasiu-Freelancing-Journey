@@ -176,3 +176,4 @@ Skipped: baseball site and Clio integration (both require Zoom/video calls), edu
 | 2026-12-03 11:01 UTC | Quick Get US (WP landing page, car accessory, client Olu) | $1,200 fixed, 2.5-3 wks | 20 Connects + 6 boost (1st) | Sent | proposal 2128444048377659393 |
 | 2026-12-03 11:08 UTC | Insa, Germany (WP + shop: WooCommerce vs Shopify) | $25/hr | 13 Connects + 7 boost (top 4) | Sent | proposal 2128445966994989057 |
 | 2026-12-03 11:10 UTC | Dogan, Turkey (domains, email, Wix machine page, SEO) | $240 fixed | 14 Connects + 5 boost (top 4) | Sent | proposal 2128446461333057537 |
+| 2026-12-03 13:08 UTC | SureBath, South Africa (WP lead landing page) | $700 fixed, 7-10 days | 8 Connects, no boost (top bids 12-31) | Sent | proposal 2128476019085131777 |

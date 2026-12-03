@@ -145,3 +145,13 @@
 - Opening: set up the two new sections before turning on languages, or pay twice.
 - Proof: 603mtech.com, westsidedetail.com, themeadowsstirling.com.
 - Status: Submitted.
+
+## 2026-12-03: Wix Website Designer & Developer, 5 pages (UK)
+- Job: https://www.upwork.com/jobs/~022128209255496643159 (proposal id 2128313900693221377)
+- Client: UK, $430 spent, 4 of 5 jobs hired, 5.0 rating, payment verified.
+- Sent on Adam's "send it" (2026-12-03). Connects: 16. No boost (top 4 needed 16, cap 10).
+- Bid: $225 fixed (budget $250, average $246). 5 calendar days from content.
+- Opening: classic Wix Editor has no tablet view; recommended Wix Studio.
+- Proof: 603mtech.com, westsidedetail.com, zeusoffroad.com, themeadowsstirling.com.
+- Skipped same scan: real estate landing page (no real estate proof).
+- Status: Submitted.

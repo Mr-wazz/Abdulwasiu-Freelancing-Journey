@@ -172,3 +172,4 @@ Skipped: baseball site and Clio integration (both require Zoom/video calls), edu
 - 2026-12-03: Leon Development letter edited, proof swapped to construction sites (Lodrix, UC-DB, BYGCTX, EBK). Boost 5 refused (top 4 needed 19).
 | 2026-12-03 08:25 UTC | Sky Blue Motors (AU car dealer, WordPress) | $21/hr, fixed $285 offered | 9 Connects, no boost (top bids 56-70) | Sent | proposal 2128404640466907137 |
 | 2026-12-03 08:52 UTC | Austria WP agency (white-label, long term) | $5/hr (Adam's call, upsell later), asked for manual time | 20 Connects, no boost | Sent | proposal 2128411588653867009 |
+| 2026-12-03 10:21 UTC | Fab2Fit UK (Wix Studio, engineering software) | $340 fixed, 7-9 days | 9 Connects + 3 boost (1st) | Sent | proposal 2128434444439355393 |

@@ -170,3 +170,4 @@ Skipped: baseball site and Clio integration (both require Zoom/video calls), edu
 - 2026-12-03 | Redesign Leon Development website + Contracting page (GA real estate, Squarespace) | job 2128333613024117394 | $25/hr, $485 fixed offered | 8 Connects, no boost (top 4 needed 15+) | 27 proposals at send | Pending
 - 2026-12-03 | Wix website design (US Amazon product brand, 7 pages) | job 2128218683561008081 | $18/hr, $195 homepage milestone offered | 16 Connects, no boost (top 4 needed 29) | 18 proposals at send | client prefers Philippines (advisory) | Pending
 - 2026-12-03: Leon Development letter edited, proof swapped to construction sites (Lodrix, UC-DB, BYGCTX, EBK). Boost 5 refused (top 4 needed 19).
+| 2026-12-03 08:25 UTC | Sky Blue Motors (AU car dealer, WordPress) | $21/hr, fixed $285 offered | 9 Connects, no boost (top bids 56-70) | Sent | proposal 2128404640466907137 |

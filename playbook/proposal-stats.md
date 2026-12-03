@@ -31,3 +31,7 @@
 | 2026-12-02 | Wix landscaping one-page | US, new, unverified | $125 | 5-10 | 0.5 | 9 | 2 | | | | |
 | 2026-12-02 | Wix multilingual setup | US, 140 hires | $20 | <5 | 0.3 | 11 | 3 | | | | |
 | 2026-12-03 | Wix 5-page site, UK | UK, $430 spent | $225 | ~23 | 5 | 16 | 0 | | | | |
+| 2026-12-03 | LMS education platform | Vietnam, new | $20/hr | 3 | 4.5 | 15 | 0 | | | | |
+| 2026-12-03 | Divi 4 to 5 migration | US, new | $18/hr | 28 | 6 | 10 | 0 | | | | |
+| 2026-12-03 | Migrate 5 WP sites | UK, $3.2K | $45 | 24 | 5 | 14 | 0 | | | | |
+| 2026-12-03 | Cognitive Wealth assessments | US, new | $20/hr | 40 | 2.5 | 19 | 0 | | | | |

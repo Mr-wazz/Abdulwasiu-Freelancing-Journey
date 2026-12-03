@@ -155,3 +155,11 @@
 - Proof: 603mtech.com, westsidedetail.com, zeusoffroad.com, themeadowsstirling.com.
 - Skipped same scan: real estate landing page (no real estate proof).
 - Status: Submitted.
+
+## 2026-12-03: Sweep of all open WordPress jobs (Adam: "send to all the wordpress job that is still open")
+Sent:
+- Educational LMS platform (Vietnam client, US/Canada freelancers only), $20/hr, 15 Connects, 3 proposals at send. Proposal 2128317919528513537.
+- Divi 4 to Divi 5 migration (US, new client, unverified), $18/hr + $70 fixed audit step, 10 Connects, 28 proposals. Proposal 2128318082807865345.
+- Migrate 5 WordPress sites (UK, $3.2K spent, 64% hire), $45 fixed for first site, 14 Connects, 24 proposals. Proposal 2128318151230242817.
+- Cognitive Wealth math assessments + WooCommerce (US, new), $20/hr, Phase 1 $485, 19 Connects, 40 proposals. Proposal 2128318240733396993.
+Skipped: baseball site and Clio integration (both require Zoom/video calls), education SEO fixes (max $15/hr under floor), AWS code retrieval and AWS advisor (not lane), GHL blocking (not lane), Brazil ongoing dev (unverified, generic), design-only UX jobs, everything at 50+ proposals.

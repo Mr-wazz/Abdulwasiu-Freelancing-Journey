@@ -173,3 +173,4 @@ Skipped: baseball site and Clio integration (both require Zoom/video calls), edu
 | 2026-12-03 08:25 UTC | Sky Blue Motors (AU car dealer, WordPress) | $21/hr, fixed $285 offered | 9 Connects, no boost (top bids 56-70) | Sent | proposal 2128404640466907137 |
 | 2026-12-03 08:52 UTC | Austria WP agency (white-label, long term) | $5/hr (Adam's call, upsell later), asked for manual time | 20 Connects, no boost | Sent | proposal 2128411588653867009 |
 | 2026-12-03 10:21 UTC | Fab2Fit UK (Wix Studio, engineering software) | $340 fixed, 7-9 days | 9 Connects + 3 boost (1st) | Sent | proposal 2128434444439355393 |
+| 2026-12-03 11:01 UTC | Quick Get US (WP landing page, car accessory, client Olu) | $1,200 fixed, 2.5-3 wks | 20 Connects + 6 boost (1st) | Sent | proposal 2128444048377659393 |

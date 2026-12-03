@@ -79,6 +79,10 @@ Never write "I built", "my work" or "my client" about a reference site.
 | https://purelyelizabeth.com/ | Food brand, e-commerce, Shopify-style stores | "worked on as a web developer" |
 | https://lunchbox.io/ | Restaurant tech, SaaS, ordering | "worked on as a web developer" |
 | https://delassus.com/en/ | Agriculture, fresh produce, corporate | "worked on as a web developer" |
+| https://www.lodrix.co.uk/ | Construction, contractor | "worked on as a web developer" |
+| https://www.uc-db.net/ | Construction, contractor | "worked on as a web developer" |
+| https://www.bygctx.com/ | Construction, builder (Texas) | "worked on as a web developer" |
+| https://www.ebkconstruction.ca/ | Construction (Canada) | "worked on as a web developer" |
 | https://www.603mtech.com/ | Automotive, Mercedes service shop, booking | "worked on as the website developer" |
 | https://www.hmbautorepair.com/ | Automotive, auto repair | "worked on as the website developer" |
 | https://www.westsidedetail.com/ | Automotive, car detailing | "worked on as the website developer" |

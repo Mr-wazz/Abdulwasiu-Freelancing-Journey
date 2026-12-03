@@ -180,3 +180,4 @@ Skipped: baseball site and Clio integration (both require Zoom/video calls), edu
 | 2026-12-03 15:55 UTC | Stefan, Switzerland (WP EN+Chinese, cPanel email, 5 days) | $500 fixed | 14 Connects, no boost (top bids 29-45) | Sent | proposal 2128518101721505793 |
 | 2026-12-03 16:15 UTC | Brazil winter clothing store (WooCommerce) | $24/hr | 11 + 5 boost | Sent | proposal 2128522184730632193 |
 | 2026-12-03 16:55 UTC | Ukraine WP consultation (Elementor + Woo) | $60 fixed | 11, no boost | Sent | proposal 2128532913373343745 |
+| 2026-12-03 21:10 UTC | US WP critical error after host move | $40 fixed | 7, no boost | Sent | proposal 2128597330044354561 |

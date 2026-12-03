@@ -166,3 +166,4 @@ Skipped: baseball site and Clio integration (both require Zoom/video calls), edu
 
 - 2026-12-03 | Website Developer Needed (InvincibleBrain.com, brain health brand, US VA) | job 2128319047654048960 | $485 fixed Phase 1 (Figma homepage + direction) | 18 Connects + 5 boost | 11 proposals at send | Proof: One Medical, Keerah Beauty, Space CPH | Pending
 - 2026-12-03 | I want to upgrade and improve my website (Prime Electrics, UK electrical certs) | job 2128327270077020914 | $270 fixed (competitor report + fixes) | 13 Connects + 3 boost (1st) | 0 proposals at send | Pending
+- 2026-12-03 | Web Developer and Designer Needed (Black Girls Govern, US nonprofit, HTML to WordPress) | job 2128335104986515510 | $40/hr (posted min) | 10 Connects + 3 boost (1st) | 3 proposals at send | Pending

@@ -163,3 +163,5 @@ Sent:
 - Migrate 5 WordPress sites (UK, $3.2K spent, 64% hire), $45 fixed for first site, 14 Connects, 24 proposals. Proposal 2128318151230242817.
 - Cognitive Wealth math assessments + WooCommerce (US, new), $20/hr, Phase 1 $485, 19 Connects, 40 proposals. Proposal 2128318240733396993.
 Skipped: baseball site and Clio integration (both require Zoom/video calls), education SEO fixes (max $15/hr under floor), AWS code retrieval and AWS advisor (not lane), GHL blocking (not lane), Brazil ongoing dev (unverified, generic), design-only UX jobs, everything at 50+ proposals.
+
+- 2026-12-03 | Website Developer Needed (InvincibleBrain.com, brain health brand, US VA) | job 2128319047654048960 | $485 fixed Phase 1 (Figma homepage + direction) | 18 Connects + 5 boost | 11 proposals at send | Proof: One Medical, Keerah Beauty, Space CPH | Pending

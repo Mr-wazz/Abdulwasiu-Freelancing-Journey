@@ -10,7 +10,7 @@ Goal: a system that finds businesses with a clear problem, audits them, sends a 
 | Facebook Page + Messenger inbound | Automatic replies to people who message you | Low | Add in phase 2 |
 
 ## The flow
-1. FIND: pick a niche and city (example: dentists in Lagos, gyms in Toronto). Pull businesses from Google Maps.
+1. FIND: pick a niche and city (example: dentists in Houston, gyms in Toronto). Pull businesses from Google Maps.
 2. AUDIT: check website speed, mobile view, booking, forms, SEO basics, reviews, social links. Score each lead 0 to 100.
 3. PICK: only contact leads with a clear problem and a reachable owner email.
 4. WRITE: personal email with ONE finding and the money it costs them. No attachments, no hype.

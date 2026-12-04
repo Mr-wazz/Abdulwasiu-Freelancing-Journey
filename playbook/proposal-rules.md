@@ -53,3 +53,19 @@ Why we changed: 13 proposals sent, 0 views. Good jobs fill to 50+ proposals in 1
 
 ## Auto-send
 Adam's standing approval (2026-11-20) still applies: proposals that pass every rule are submitted without waiting.
+
+## 2026-12-04: Reset after 25 proposals, 3 views, 0 replies (replaces Volume Strategy)
+What went wrong:
+1. Too late. Most sends went out 2 to 36 hours after posting, at 20 to 50 proposals. The "critical error" job had 51 proposals and the client opened none.
+2. No boost. 16 of 25 had no boost, so they sat under boosted, high-JSS profiles. 2 of the 3 views came from boosted proposals.
+3. Lanes were too spread out: Wix, Squarespace, Divi, LMS. A WordPress profile loses those jobs to platform specialists.
+4. Competitors average 26 jobs, $7.7K earned and 98% JSS. Adam has 2 jobs, so he only wins where few others apply.
+
+New rules:
+- Fresh only: posted under 60 minutes ago and under 10 proposals. Skip the rest, even if they look good.
+- WordPress only: fixes, speed, malware, migration, Elementor builds, WooCommerce. No Wix, Squarespace, Divi or Shopify.
+- Clients: payment verified, at least 1 past hire, hire rate 30%+. No zero-hire clients with vague briefs.
+- Boost every send to the top 3 when the total stays at or under 25 Connects. Skip the job if it doesn't.
+- Fewer and better: 4 to 6 strong proposals a day beats 20 weak ones.
+- Small fixed-price jobs first ($40 to $300 fixes and speed work), to earn the first 5 reviews fast.
+- Cover letter: 80 to 120 words, a specific finding from their site in line 1, one proof link, one question.

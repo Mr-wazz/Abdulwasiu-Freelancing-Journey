@@ -182,3 +182,4 @@ Skipped: baseball site and Clio integration (both require Zoom/video calls), edu
 | 2026-12-03 16:55 UTC | Ukraine WP consultation (Elementor + Woo) | $60 fixed | 11, no boost | Sent | proposal 2128532913373343745 |
 | 2026-12-03 21:10 UTC | US WP critical error after host move | $40 fixed | 7, no boost | Sent | proposal 2128597330044354561 |
 | 2026-12-04 01:15 UTC | Canada sitemap + crawler fix (shipx.app, samedayexpress.ca) | $150 fixed | 9, no boost | Sent | proposal 2128657780701675521 |
+| 2026-12-04 10:26 UTC | Canada wedding coordinator site (WP/Elementor) | $20/hr | 13, no boost | Sent | proposal 2128797755619028993 |

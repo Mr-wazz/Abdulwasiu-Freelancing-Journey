@@ -46,7 +46,7 @@ Why we changed: 13 proposals sent, 0 views. Good jobs fill to 50+ proposals in 1
 26. Never agree to price changes, deadlines or free work in messages. Say Adam will confirm and alert him.
 
 ## F. Speed and volume routine
-27. Scan every 20 minutes during US hours (6pm to 1am Lagos time is peak; weekdays carry most volume). Decide on first sighting, never "next scan".
+27. Scan every 20 minutes during US hours (weekdays carry most volume). Decide on first sighting, never "next scan".
 28. Each run: smart_search most_recent plus keyword searches (wordpress, elementor, woocommerce, wix, wordpress speed, wordpress bug fix, wordpress landing page, wordpress migration, wordpress maintenance, hacked website, website redesign). Apply to every job that passes, best fit first.
 29. Track in proposal-stats.md. Daily line: sent, viewed, replied. If views stay under 25% for a week, check price and client quality before buying more Connects.
 30. Friday review with Adam: reply rate by price band and by fixed vs hourly. Change a rule only when a pattern repeats 3 times, with the date.

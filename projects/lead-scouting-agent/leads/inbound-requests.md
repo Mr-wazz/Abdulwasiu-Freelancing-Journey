@@ -43,3 +43,9 @@ English translation:
 
 ## How I search
 Upwork search by title (GoHighLevel, funnel, landing page) sorted by newest, verified payment only, under 10 proposals when possible. I check each job is still open before listing it.
+
+## Upwork scan 2026-12-07 23:12 UTC (nothing strong, most posts are low budget)
+1. One-Time WooCommerce Technical and On-Page SEO Setup, 800 USD fixed, expert, 20 to 50 proposals. Client has a WordPress, Elementor Pro and WooCommerce store (greendotyerbamate.com) with a speed stack already in place. Link: https://www.upwork.com/jobs/~022130000715103168780 . Fit: WordPress and WooCommerce. Check scope before applying.
+2. Webmaster for an ethically focused website, 15 to 30 USD per hour, more than 6 months, under 30 hours a week. Client has spent 51,500 USD and made 42 hires, rating 4.99. 20 to 50 proposals. Link: https://www.upwork.com/jobs/~022129992301413230860 . Fit: ongoing retainer style work (landing pages, newsletters, maintenance).
+3. Skipped: GHL funnel copy job (25 USD), Wix jobs under 100 USD, VA and appointment setter roles, a 50 to 100 USD per hour WordPress job with 50+ proposals and a Beaver Builder requirement.
+Note: you already applied to the WordPress Site Maintenance and Optimization job (Upwork shows applied). An Upwork message from Jake H. arrived in the inbox on 7 December, check it on Upwork.

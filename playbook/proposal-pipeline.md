@@ -184,3 +184,4 @@ Skipped: baseball site and Clio integration (both require Zoom/video calls), edu
 | 2026-12-04 01:15 UTC | Canada sitemap + crawler fix (shipx.app, samedayexpress.ca) | $150 fixed | 9, no boost | Sent | proposal 2128657780701675521 |
 | 2026-12-04 10:26 UTC | Canada wedding coordinator site (WP/Elementor) | $20/hr | 13, no boost | Sent | proposal 2128797755619028993 |
 | 2026-12-07 19:10 UTC | US Arizona WP login fix + memory limit + plugin updates (client 5.0, $792 spent) | $20/hr, 1-2 hrs est | 14 + 5 boost (top 4) | Sent at 0 proposals | proposal 2130016739688300545 |
+| 2026-12-11 01:15 UTC | US (IL) migrate 8 WP sites from cPanel backup, no cPanel, patch PHP (client 4.74, $79k spent, 59% hire) | $20/hr, fixed quote after backup review | 16 + 4 boost (1st) | Sent at 6 proposals, 14 min after post | proposal 2131194330358542337 |

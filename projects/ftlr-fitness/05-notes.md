@@ -193,3 +193,8 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - Leah asked "Open to ideas" for reaching 1,000 users; she emails members from the Base44 admin area.
 - Pitched GoHighLevel (not MailerLite). Plan for Leah written: 02-work/FTLR-GHL-Plan.md. Phases and internal pricing in 04-upsell.md.
 - Instagram launch post content drafted for Up Agency; Leah's OK to show the app is still needed.
+
+## 15 Dec 2026: commission partnership
+- Leah declined Android. App live but few users. She plans a commission marketer, gave Abdulwasiu first chance: 30% of sign ups that convert after the trial. Abdulwasiu accepted.
+- Asked her: recurring or first payment, tracking, payout dates, price. Waiting.
+- Tracker, open questions and agreement draft: 02-work/commission-deal.md.

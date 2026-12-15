@@ -103,3 +103,7 @@ Internal pricing (Fiverr custom offers, one phase at a time, do not lead with it
 - GHL software: Leah pays GHL directly (about $97 per month, Starter) in her own account, OR use an agency sub account and bundle into the monthly fee. Decide before quoting. Never move payment off Fiverr.
 Checks before promising: Base44 to GHL member sync needs a webhook or Zapier, test first. SMS in the US needs A2P 10DLC registration (takes days to weeks): set expectations. Domain auth (SPF, DKIM, DMARC) needed for email delivery; Leah logs in herself.
 Status: pitched 12 Nov. Waiting for Leah's reply. Next: send the plan when she says yes, then Phase 1 offer.
+
+## 15 Dec 2026: commission deal replaces paid growth offers
+- Android declined. Growth work is now paid by 30% commission on converted trial users (no setup fee yet). Terms in 02-work/commission-deal.md.
+- Risk: income depends on conversion. Ask that Leah pays ad spend and tools. Consider a small setup fee later if GHL build is large.

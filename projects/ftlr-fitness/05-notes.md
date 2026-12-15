@@ -199,3 +199,4 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - Asked her: recurring or first payment, tracking, payout dates, price. Waiting.
 - Tracker, open questions and agreement draft: 02-work/commission-deal.md.
 - 15 Dec reply from Leah: ALL new sign ups count (any source) while working together, except the 2 who joined before. Monthly: 30% every month. Annual: 30% once processed. Payout within a week of Apple paying her. Open: trial meaning, gross or net, annual renewals, after the deal ends, refunds, start date.
+- 15 Dec second reply: 3 month exclusive agreement, 30% of full price, annual first year only, monthly while active, ends when agreement ends, start ASAP. Agreement drafted: 02-work/commission-agreement.md. Confirm monthly price and payouts for sales near the end.

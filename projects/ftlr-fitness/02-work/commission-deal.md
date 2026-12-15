@@ -14,6 +14,16 @@ Started 15 Dec 2026. Leah: "any sign ups over the trial period would be paid 30%
 | Payout | Within 1 week of Leah receiving Apple's payment. Leah will check Apple's schedule | 15 Dec 2026 |
 | Price | Monthly $12.99, Annual $99.99 (App Store Connect) | to confirm |
 
+## Final terms from Leah (15 Dec, second reply)
+- No "trial period": it meant a trial of working together. Replaced by a 3 month agreement, Leah exclusive to Abdulwasiu.
+- 30% of FULL price. Leah's examples: $30 annual, $3 monthly (30% of $12.99 is $3.90: confirm price).
+- Annual: first year only. Monthly: every month while the agreement runs.
+- Agreement ends: commission ends.
+- Refunds: returned or deducted (sales are final anyway).
+- Start: as soon as ready.
+- Agreement text: 02-work/commission-agreement.md
+- Still to confirm: monthly price ($12.99 vs $10), point 6 (sales during the term paid after the end date), payment method, start date.
+
 ## Answered by Leah 15 Dec (see Agreed). Original questions:
 1. Recurring every month the user stays, or first payment only?
 2. Tracking: referral link or promo code?

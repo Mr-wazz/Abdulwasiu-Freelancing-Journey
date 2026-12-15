@@ -6,14 +6,29 @@ Started 15 Dec 2026. Leah: "any sign ups over the trial period would be paid 30%
 | Term | Value | Date |
 |---|---|---|
 | Rate | 30% of paid sign ups after the trial | 15 Dec 2026 |
+| Which sign ups | ALL new sign ups from any source while we work together, not only ones I bring | 15 Dec 2026 |
+| Excluded | The 2 sign ups who joined before the deal | 15 Dec 2026 |
+| Monthly plan | 30% of every monthly payment | 15 Dec 2026 |
+| Annual plan | 30% of the annual payment once processed | 15 Dec 2026 |
+| Tracking | Not needed, every sign up counts | 15 Dec 2026 |
+| Payout | Within 1 week of Leah receiving Apple's payment. Leah will check Apple's schedule | 15 Dec 2026 |
+| Price | Monthly $12.99, Annual $99.99 (App Store Connect) | to confirm |
 
-## Asked, waiting for Leah (15 Dec)
+## Answered by Leah 15 Dec (see Agreed). Original questions:
 1. Recurring every month the user stays, or first payment only?
 2. Tracking: referral link or promo code?
 3. Payout dates?
 4. Subscription price? (App Store Connect shows Monthly $12.99, Annual $99.99. Confirm.)
 
-## Still unclear (ask next)
+## Still unclear after Leah's reply (asked or to ask)
+A. "Once trial period begins": the app's free trial, or a trial period of our partnership? If partnership: how long, and what happens after it?
+B. 30% of the full price, or of what Leah receives after Apple's cut?
+C. Annual renewals: 30% again each year?
+D. When the partnership ends: do commissions on subscribers who joined during it continue, and for how long?
+E. Refunds: commission removed for refunded payments?
+F. Start date of the deal.
+
+## Older list (some now answered)
 5. 30% of what: the full price, or what Leah receives after Apple's cut (15% or 30%)? Example: $12.99 full = $3.90; after a 15% Apple cut ($11.04) = $3.31.
 6. Annual plan: 30% of $99.99 once, and again at each renewal?
 7. How long commission lasts per user (forever, 12 months, while the deal is active)?

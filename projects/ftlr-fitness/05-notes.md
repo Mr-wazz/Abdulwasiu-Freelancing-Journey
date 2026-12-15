@@ -198,3 +198,4 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - Leah declined Android. App live but few users. She plans a commission marketer, gave Abdulwasiu first chance: 30% of sign ups that convert after the trial. Abdulwasiu accepted.
 - Asked her: recurring or first payment, tracking, payout dates, price. Waiting.
 - Tracker, open questions and agreement draft: 02-work/commission-deal.md.
+- 15 Dec reply from Leah: ALL new sign ups count (any source) while working together, except the 2 who joined before. Monthly: 30% every month. Annual: 30% once processed. Payout within a week of Apple paying her. Open: trial meaning, gross or net, annual renewals, after the deal ends, refunds, start date.

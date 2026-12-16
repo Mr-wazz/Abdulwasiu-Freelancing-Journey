@@ -14,7 +14,7 @@
 - Annual plan: 30% of the first year's payment only (for example $30.00 on $99.99). Renewals are not included.
 - Not included: the members who subscribed before the start date.
 
-**5. Payouts.** FTLR pays Partner within 7 days of receiving Apple's payment for those sales, together with a simple report of the sales it covers. Payment method: a Fiverr custom order for each payout, in US dollars.
+**5. Payouts.** FTLR pays Partner within 7 days of receiving Apple's payment for those sales, together with a simple report of the sales it covers. Payment method: Sendwave transfer to Partner. Amounts are set in US dollars.
 
 **6. Sales near the end.** Commission is earned on the date of the sale. Sales made during the term are paid when Apple pays FTLR, even if that is after the end date.
 

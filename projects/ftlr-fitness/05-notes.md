@@ -207,3 +207,4 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - She hates marketing and is excited to work this way. She makes workouts, recipes, runs the app.
 - Agreement filled: Mon 21 Dec 2026 to Sat 20 Mar 2027, payout by Fiverr custom order (Abdulwasiu can change this).
 - Next: send agreement, get signature, collect the kickoff items from the growth plan.
+- 16 Dec: payout method changed to Sendwave, sent directly by Leah (Abdulwasiu's choice). Agreement now a designed confidential PDF: 02-work/FTLR-Commission-Agreement-CONFIDENTIAL.pdf (source commission-agreement.html). Added clause 11 Confidentiality.

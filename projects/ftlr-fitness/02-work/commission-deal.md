@@ -22,7 +22,7 @@ Started 15 Dec 2026. Leah: "any sign ups over the trial period would be paid 30%
 - Refunds: returned or deducted (sales are final anyway).
 - Start: as soon as ready.
 - Agreement text: 02-work/commission-agreement.md
-- 16 Dec: Leah confirmed monthly $12.99 ($3.90) and that sales made during the term are paid after the end date. Still open: start date (proposed Mon 21 Dec 2026 to 20 Mar 2027), payment method (proposed Fiverr custom order), signing.
+- 16 Dec: Leah confirmed monthly $12.99 ($3.90) and that sales made during the term are paid after the end date. Still open: start date (proposed Mon 21 Dec 2026 to 20 Mar 2027), payment method: Sendwave (decided 16 Dec), signing.
 
 ## Answered by Leah 15 Dec (see Agreed). Original questions:
 1. Recurring every month the user stays, or first payment only?

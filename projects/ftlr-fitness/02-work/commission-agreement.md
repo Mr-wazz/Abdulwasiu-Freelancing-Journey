@@ -3,7 +3,7 @@
 **Between:** For the Long Run Fitness LLC ("FTLR"), represented by Leah Stukov
 **And:** Oyenola Abdulwasiu, Up Agency ("Partner")
 
-**1. Term.** This agreement runs for 3 months, from [START DATE] to [END DATE]. We can extend it in writing.
+**1. Term.** This agreement runs for 3 months, from Monday 21 December 2026 to Saturday 20 March 2027. We can extend it in writing.
 
 **2. Exclusive.** During the term, FTLR will not work with any other marketer paid by commission for the FTLR Fitness app.
 
@@ -14,7 +14,7 @@
 - Annual plan: 30% of the first year's payment only (for example $30.00 on $99.99). Renewals are not included.
 - Not included: the members who subscribed before the start date.
 
-**5. Payouts.** FTLR pays Partner within 7 days of receiving Apple's payment for those sales, together with a simple report of the sales it covers. Payment method: [METHOD], in US dollars.
+**5. Payouts.** FTLR pays Partner within 7 days of receiving Apple's payment for those sales, together with a simple report of the sales it covers. Payment method: a Fiverr custom order for each payout, in US dollars.
 
 **6. Sales near the end.** Commission is earned on the date of the sale. Sales made during the term are paid when Apple pays FTLR, even if that is after the end date.
 

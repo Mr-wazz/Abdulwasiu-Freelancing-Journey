@@ -200,3 +200,10 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - Tracker, open questions and agreement draft: 02-work/commission-deal.md.
 - 15 Dec reply from Leah: ALL new sign ups count (any source) while working together, except the 2 who joined before. Monthly: 30% every month. Annual: 30% once processed. Payout within a week of Apple paying her. Open: trial meaning, gross or net, annual renewals, after the deal ends, refunds, start date.
 - 15 Dec second reply: 3 month exclusive agreement, 30% of full price, annual first year only, monthly while active, ends when agreement ends, start ASAP. Agreement drafted: 02-work/commission-agreement.md. Confirm monthly price and payouts for sales near the end.
+
+## 16 Dec 2026: Leah confirmed the last terms
+- Monthly is $12.99, so commission is $3.90 a month. Annual $99.99 gives $30.
+- Sales made during the 3 months are paid even if Apple pays after the end date.
+- She hates marketing and is excited to work this way. She makes workouts, recipes, runs the app.
+- Agreement filled: Mon 21 Dec 2026 to Sat 20 Mar 2027, payout by Fiverr custom order (Abdulwasiu can change this).
+- Next: send agreement, get signature, collect the kickoff items from the growth plan.

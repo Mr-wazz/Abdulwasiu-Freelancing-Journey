@@ -40,3 +40,5 @@ Status: NOT delivered. Blocked on build 13.
 - [x] Version 1.0 approved and live in the App Store
 - [x] Subscriptions approved with version 1.0.1 (12 Nov)
 - [ ] Plans load in the live app and a purchase works
+
+- 17 Dec 2026: execution plan for the commission deal written (02-work/execution-plan.md).

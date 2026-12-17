@@ -210,3 +210,9 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - 16 Dec: payout method changed to Sendwave, sent directly by Leah (Abdulwasiu's choice). Agreement now a designed confidential PDF: 02-work/FTLR-Commission-Agreement-CONFIDENTIAL.pdf (source commission-agreement.html). Added clause 11 Confidentiality.
 - 16 Dec: Leah confirmed start Mon 21 Dec. Handles @leahstukov (main), @ftlr_fitness (business). No email list, she sends blasts in the app. Sent photoshoot, app screens, recipe cards, logo, 2 videos. Asked if Sendwave is fee free for her. Inventory and week 1 posts: 02-work/content-inventory.md. Media kept local only (repo is public).
 - WARNING 16 Dec: this repo is PUBLIC. The confidential agreement PDF and commission terms are visible. Asked Abdulwasiu to make the repo private.
+
+## 17 Dec 2026
+- User will make the GitHub repo private himself.
+- Session moved to a local folder "FTLR Fitness" (media + plan live there).
+- Wrote 02-work/execution-plan.md: simple 5 phase plan (setup, warm up, New Year push, January, Feb, final push), daily and weekly routine.
+- Next asks to Leah: RevenueCat viewer access, Meta Business Suite invite, signed agreement.

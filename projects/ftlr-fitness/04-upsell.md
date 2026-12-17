@@ -107,3 +107,5 @@ Status: pitched 12 Nov. Waiting for Leah's reply. Next: send the plan when she s
 ## 15 Dec 2026: commission deal replaces paid growth offers
 - Android declined. Growth work is now paid by 30% commission on converted trial users (no setup fee yet). Terms in 02-work/commission-deal.md.
 - Risk: income depends on conversion. Ask that Leah pays ad spend and tools. Consider a small setup fee later if GHL build is large.
+
+- 17 Dec 2026: at the end of the deal (20 Mar 2027) offer a renewal using the final report numbers.

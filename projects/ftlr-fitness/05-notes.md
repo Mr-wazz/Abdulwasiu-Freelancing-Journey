@@ -222,3 +222,4 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - 17 Dec (later 2): Week 1 posts + captions + reel script uploaded to Google Drive folder "FTLR Fitness - Week 1 Posts (21 to 28 Dec)" (user's Drive, private).
 - Reel plan changed: Leah films 5 clips from reel-shooting-script.md, Claude edits. ffmpeg downloaded to "FTLR Fitness/tools/bin" but auto mode blocked running it; needs the user's OK. Fallback: Apple's built in AVFoundation (Swift).
 - Interactive checklist made as a private Claude artifact: https://claude.ai/artifact/BUz1tbkwg7k4REJintDkri (ticks sync).
+- 17 Dec: user OK'd ffmpeg. It runs (v9.1, drawtext/subtitles/xfade). Test edit worked. Leah's clip WA0237 is an 'Now Available on the App Store' promo, use it as the reel end card.

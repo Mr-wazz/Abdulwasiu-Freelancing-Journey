@@ -110,3 +110,4 @@ Status: pitched 12 Nov. Waiting for Leah's reply. Next: send the plan when she s
 
 - 17 Dec 2026: at the end of the deal (20 Mar 2027) offer a renewal using the final report numbers.
 - 17 Dec 2026: if posts perform, offer a monthly content package after the deal (design + captions + scheduling).
+- 17 Dec 2026: reel editing is a good paid add on after the deal (monthly reels package).

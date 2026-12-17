@@ -219,3 +219,6 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - 17 Dec (later): User has FULL RevenueCat access (can track sales himself). Leah has sent the signed agreement.
 - Made week 1 post images (9 PNGs, Instagram 1080x1350 + 1 story) and captions. Images live only in the local folder "FTLR Fitness/Week-1-Posts" (they use Leah's photos, repo is public). Captions copied to 02-work/week1-captions.md.
 - Next: Leah approves the posts, ManyChat START auto reply set up, reel clips picked.
+- 17 Dec (later 2): Week 1 posts + captions + reel script uploaded to Google Drive folder "FTLR Fitness - Week 1 Posts (21 to 28 Dec)" (user's Drive, private).
+- Reel plan changed: Leah films 5 clips from reel-shooting-script.md, Claude edits. ffmpeg downloaded to "FTLR Fitness/tools/bin" but auto mode blocked running it; needs the user's OK. Fallback: Apple's built in AVFoundation (Swift).
+- Interactive checklist made as a private Claude artifact: https://claude.ai/artifact/BUz1tbkwg7k4REJintDkri (ticks sync).

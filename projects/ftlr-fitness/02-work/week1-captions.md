@@ -53,19 +53,15 @@ The full recipe (and many more) is inside the FTLR app. Comment START and I'll s
 ## Wed 23 Dec: Reel, 3 moves to undo holiday travel
 File: 03-Wed23-Reel-Cover (use as the reel cover)
 
-**How to make the reel (CapCut, free):**
-1. Take 3 short clips (5 sec each) of mobility moves from the app workouts or the 2 videos Leah sent.
-2. Put them in order. Add text on each clip: "Move 1", "Move 2", "Move 3".
-3. Add a trending sound from Instagram.
-4. Upload the cover image as the reel cover.
+**How it gets made:** Leah films 5 short clips using REEL-SHOOTING-SCRIPT-for-Leah. She sends them, and we edit the reel (cuts, text on screen, captions, cover). Add a trending sound in Instagram when posting. Leah approves the final reel before it goes out.
 
 ```
 Long drive or flight this week? Your hips and back will thank you 🙏
 
 3 moves, 5 minutes, no equipment:
-1️⃣ Move 1
-2️⃣ Move 2
-3️⃣ Move 3
+1️⃣ Lunge with a twist
+2️⃣ 90/90 hip switch
+3️⃣ Cobra to Child's Pose
 
 Save this and do it when you land ✈️
 
@@ -73,7 +69,7 @@ Want the full mobility routine? Comment START 👇
 
 #mobility #stretching #hipmobility #travelworkout #fitnesscoach
 ```
-(Replace "Move 1, 2, 3" with the real move names once you pick the clips.)
+(If Leah swaps a move, change the name here.)
 
 ## Thu 24 Dec: Christmas Eve
 File: 04-Thu24-Christmas-Eve

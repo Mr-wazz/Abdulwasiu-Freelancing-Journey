@@ -43,3 +43,4 @@ Status: NOT delivered. Blocked on build 13.
 
 - 17 Dec 2026: execution plan for the commission deal written (02-work/execution-plan.md).
 - 17 Dec 2026: week 1 posts designed (9 images) with captions and posting guide.
+- 17 Dec 2026: Drive upload, reel shooting script, interactive checklist artifact.

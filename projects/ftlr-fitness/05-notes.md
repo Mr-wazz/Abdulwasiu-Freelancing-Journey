@@ -216,3 +216,6 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - Session moved to a local folder "FTLR Fitness" (media + plan live there).
 - Wrote 02-work/execution-plan.md: simple 5 phase plan (setup, warm up, New Year push, January, Feb, final push), daily and weekly routine.
 - Next asks to Leah: RevenueCat viewer access, Meta Business Suite invite, signed agreement.
+- 17 Dec (later): User has FULL RevenueCat access (can track sales himself). Leah has sent the signed agreement.
+- Made week 1 post images (9 PNGs, Instagram 1080x1350 + 1 story) and captions. Images live only in the local folder "FTLR Fitness/Week-1-Posts" (they use Leah's photos, repo is public). Captions copied to 02-work/week1-captions.md.
+- Next: Leah approves the posts, ManyChat START auto reply set up, reel clips picked.

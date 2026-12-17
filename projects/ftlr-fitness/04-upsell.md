@@ -109,3 +109,4 @@ Status: pitched 12 Nov. Waiting for Leah's reply. Next: send the plan when she s
 - Risk: income depends on conversion. Ask that Leah pays ad spend and tools. Consider a small setup fee later if GHL build is large.
 
 - 17 Dec 2026: at the end of the deal (20 Mar 2027) offer a renewal using the final report numbers.
+- 17 Dec 2026: if posts perform, offer a monthly content package after the deal (design + captions + scheduling).

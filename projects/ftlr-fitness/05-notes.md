@@ -223,3 +223,5 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - Reel plan changed: Leah films 5 clips from reel-shooting-script.md, Claude edits. ffmpeg downloaded to "FTLR Fitness/tools/bin" but auto mode blocked running it; needs the user's OK. Fallback: Apple's built in AVFoundation (Swift).
 - Interactive checklist made as a private Claude artifact: https://claude.ai/artifact/BUz1tbkwg7k4REJintDkri (ticks sync).
 - 17 Dec: user OK'd ffmpeg. It runs (v9.1, drawtext/subtitles/xfade). Test edit worked. Leah's clip WA0237 is an 'Now Available on the App Store' promo, use it as the reel end card.
+- 17 Dec: RevenueCat BASELINE (live, FTLR Fitness project, 17 Dec 2026): 4 active subscriptions (3 yearly, 1 monthly), MRR $38, 0 active trials, 6 new customers last 28 days. Anything new from 21 Dec counts for commission. 0 trials suggests no free trial is set up (check in ASC).
+- Checklist updated (52 tasks, 9 done). Wrote Base44 Superagent prompt (02-work/base44-tracker-prompt.md) so Leah can tick tasks and both get daily 8am email reminders.

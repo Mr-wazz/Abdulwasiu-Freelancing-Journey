@@ -74,3 +74,6 @@ Start date: ____
 10. Not exclusive / exclusive: [Partner is / is not] the only commission marketer for ___ months.
 
 Signed: ____ (FTLR)   ____ (Partner)   Date: ____
+
+## Baseline before the deal
+17 Dec 2026, RevenueCat live: 4 active subscriptions (3 yearly, 1 monthly), MRR $38. Only subscriptions started on or after 21 Dec 2026 count.

@@ -11,5 +11,5 @@ For a {{niche}} that can mean lost bookings every week.
 I made a short list of 3 fixes with no cost to see it. Want me to send it?
 
 Abdulwasiu
-Web and automation developer, Lagos
+Web and automation developer
 {{unsubscribe_line}}: If this is not relevant, reply "no" and I will not write again.

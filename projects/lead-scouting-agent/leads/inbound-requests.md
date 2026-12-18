@@ -49,3 +49,13 @@ Upwork search by title (GoHighLevel, funnel, landing page) sorted by newest, ver
 2. Webmaster for an ethically focused website, 15 to 30 USD per hour, more than 6 months, under 30 hours a week. Client has spent 51,500 USD and made 42 hires, rating 4.99. 20 to 50 proposals. Link: https://www.upwork.com/jobs/~022129992301413230860 . Fit: ongoing retainer style work (landing pages, newsletters, maintenance).
 3. Skipped: GHL funnel copy job (25 USD), Wix jobs under 100 USD, VA and appointment setter roles, a 50 to 100 USD per hour WordPress job with 50+ proposals and a Beaver Builder requirement.
 Note: you already applied to the WordPress Site Maintenance and Optimization job (Upwork shows applied). An Upwork message from Jake H. arrived in the inbox on 7 December, check it on Upwork.
+
+## 2026-12-18 run (Upwork, read only, nothing applied)
+Market is thin and small today. Best 3 of 10 recent verified payment jobs:
+
+1. WordPress + WooCommerce Redesign, new PHP 8 theme (Elementor). Budget $200 fixed, Canada client, rating 4.83, 13 hires, 50+ proposals, posted 17 Dec. Fits Elementor and WooCommerce. Opener: "Hi, I rebuild WooCommerce stores on PHP 8 safe Elementor themes. For PerfectSleepPad I would first back up and stage the site, then move products and checkout to the new theme without losing orders. Here are 2 similar stores: [link 1] [link 2]. Can I start with a staging copy so you see it before anything goes live?" https://www.upwork.com/jobs/~022133658088506493987
+2. WordPress Website Design Refresh. Budget $250 fixed, US home service business, 20 to 50 proposals, posted 18 Dec (fresh). Opener: "Hi, I can lift the look of your site (colors, fonts, spacing, images) without touching how it works. Send the link and I will send 3 specific changes I would make first. Examples: [link 1] [link 2]." https://www.upwork.com/jobs/~022133727318396472355
+3. Woocommerce expert and webmaster, long term. $20 to $100/hr, expert, 3 to 6 months, 50+ proposals. Good for a monthly retainer later. Opener: "Hi, I run WooCommerce maintenance for small shops: updates on staging first, backups, monitoring. I can read your site and send a short list of what keeps breaking." https://www.upwork.com/jobs/~022133614246585200004
+
+## Do not contact (opted out)
+- contactus@partridgedental.com replied "Stop!" on 2026-12-16. Never email again.

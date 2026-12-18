@@ -45,21 +45,12 @@ Want me to send it?
 Abdulwasiu
 Up Agency, web and automation
 
-## Upwork cover letter formula (under 120 words)
-1. First line repeats THEIR exact problem in their words. Never "I am a developer with 6 years".
-2. One sentence of matching proof with a link: [link 1].
-3. Two lines: what you will do first and what they get by when.
-4. One real question about their job that shows you read it.
-5. No begging, no "I would love the opportunity", no long bio.
+## Proof line (approved by Abdulwasiu 2026-12-18)
+Use ONE proof line in the cold email, only claims he can back: 6 years, 42+ projects, WordPress, WooCommerce, GoHighLevel automation, and apps shipped through App Store review (BIZLY, RiseTrack). Example: "I have built 42+ sites and booking automations over 6 years, including apps shipped through App Store review."
+Portfolio link https://up-agency-portfolio.vercel.app/ goes in the FOLLOW UP message only, not the first email.
 
-### Example (PerfectSleepPad job)
-Your old theme blocks PHP 8, so the first risk is losing orders during the move, not the design.
-I would copy the store to staging, rebuild it on a PHP 8 safe Elementor theme, test checkout and your shipping and tax rules there, then switch it live outside your busy hours. Similar store: [link].
-You will see the new store before anything touches the live site, first look within 3 days.
-One question: do you run any custom plugins for the sleep pad configuration, and do you have a staging host already?
+## Scope of this scout
+Cold email outreach only. Mr. Joe and Upwork are handled separately by Abdulwasiu and are OUT of this scout. Do not touch them.
 
-## Where the money is faster (ranked)
-1. Warm: Mr. Joe retainer proposal, Albasateen follow up, past clients, referrals. Zero cold risk.
-2. Upwork proposals using the formula above, 5 a day on jobs with fewer than 20 proposals.
-3. Cold email, 10 a day, only with a named person, verified problem, and this formula.
-4. Never more than one sender session.
+## Rules recap
+- One sender session only. Max 5 sends per run, 10 per day, named person, verified problem, plain text.

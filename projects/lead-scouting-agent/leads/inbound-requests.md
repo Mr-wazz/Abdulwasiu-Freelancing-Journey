@@ -59,3 +59,7 @@ Market is thin and small today. Best 3 of 10 recent verified payment jobs:
 
 ## Do not contact (opted out)
 - contactus@partridgedental.com replied "Stop!" on 2026-12-16. Never email again.
+- info@indigodentalsc.com replied "Not interested" 2026-12-21. Never email again.
+- info@sawtoothdentalcare.com replied "No thank you" 2026-12-21. Never email again.
+- appointment@mydentalcare.com bounced (recipient unknown) 2026-12-21. Do not retry that address.
+- frontdesk@lincolncityfamilydental.com auto reply: closed until 2026-12-29.

@@ -1,0 +1,15 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1920px;background:transparent;font-family:"Avenir Next",sans-serif}
+.wrap{position:absolute;left:0;right:0;top:var(--top,290px);display:flex;flex-direction:column;align-items:center;gap:18px}
+.small{background:#93bfa0;color:#1f4f5b;font-weight:700;font-size:var(--ss,44px);letter-spacing:3px;padding:12px 30px;border-radius:16px}
+.big{background:rgba(44,110,127,.95);color:#fff;font-weight:700;font-size:var(--bs,80px);padding:20px 44px;border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.25);text-align:center;line-height:1.1}
+.order-big-first .big{order:-1}
+</style></head><body><div class="wrap" id="w"></div>
+<script>
+const p=new URLSearchParams(location.search), w=document.getElementById('w');
+if(p.get('top'))w.style.setProperty('--top',p.get('top')+'px');
+if(p.get('bs'))w.style.setProperty('--bs',p.get('bs')+'px');
+if(p.get('ss'))w.style.setProperty('--ss',p.get('ss')+'px');
+if(p.get('bigfirst'))w.classList.add('order-big-first');
+w.innerHTML=(p.get('s')?`<div class="small">${p.get('s')}</div>`:'')+(p.get('b')?`<div class="big">${p.get('b')}</div>`:'');
+</script></body></html>

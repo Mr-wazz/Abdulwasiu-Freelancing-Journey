@@ -17,8 +17,8 @@ seg() { # name start dur overlay.png
 }
 seg 1 0.70 8.40 hook.png      # Leah's hook
 seg 2 22.35 11.28 m1.png      # Lunge with a twist
-seg 3 58.72 7.36 m2.png       # 90/90 hip switch
-seg 4 105.14 8.59 m3.png      # Cobra to Child's Pose
+seg 3 50.80 17.60 m2.png       # 90/90 hip switch (incl. setup + what it is for)
+seg 4 98.40 18.60 m3.png       # Cobra to Child's Pose (one full rep)
 seg 5 140.66 7.94 out.png     # Comment START
 # end card: App Store logo reveal, silent
 $FF -v error -y -ss 1.5 -t 4 -i $END -loop 1 -t 4 -i end.png -f lavfi -t 4 -i anullsrc=r=48000:cl=stereo -filter_complex \

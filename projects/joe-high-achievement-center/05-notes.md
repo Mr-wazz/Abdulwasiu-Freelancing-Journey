@@ -61,3 +61,4 @@
 - 24 Nov: presentation deck built (17 slides, answers all 13 brief questions, speaker notes) and prep guide written (02-work/presentation-prep.md, kept local).
 - Proposed pricing in deck (USD, to confirm with Abdulwasiu): A Playbook 1,500 once. B Sprint 1,200 a month x 3 plus 1,000 bonus. C Growth 2,000 a month x 3 plus 1,500 bonus. Tools 60 to 150 a month. Ads 0 in month one.
 - Key risk: the co-founder can do the work herself. Strategy: she keeps control, gets her hours back, Option A as a fallback.
+- 21 Dec: Mr. Joe replied, happy holidays, call Wed 23 Dec 11:00 (asked for Zoom). Sent reply and calendar invite for Google Meet instead (as promised), 2 hours, 11:00 to 13:00 Eastern (17:00 to 19:00 Lagos). Pitched how we get results: Day 60 target 15 conversations + 3 booked calls.

@@ -63,3 +63,4 @@ Market is thin and small today. Best 3 of 10 recent verified payment jobs:
 - info@sawtoothdentalcare.com replied "No thank you" 2026-12-21. Never email again.
 - appointment@mydentalcare.com bounced (recipient unknown) 2026-12-21. Do not retry that address.
 - frontdesk@lincolncityfamilydental.com auto reply: closed until 2026-12-29.
+- info@lakesidedentalpractice.co.uk asked to be removed from the mailing list 2026-12-22. Never email again.

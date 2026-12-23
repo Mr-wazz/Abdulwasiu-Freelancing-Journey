@@ -62,3 +62,11 @@
 - Proposed pricing in deck (USD, to confirm with Abdulwasiu): A Playbook 1,500 once. B Sprint 1,200 a month x 3 plus 1,000 bonus. C Growth 2,000 a month x 3 plus 1,500 bonus. Tools 60 to 150 a month. Ads 0 in month one.
 - Key risk: the co-founder can do the work herself. Strategy: she keeps control, gets her hours back, Option A as a fallback.
 - 21 Dec: Mr. Joe replied, happy holidays, call Wed 23 Dec 11:00 (asked for Zoom). Sent reply and calendar invite for Google Meet instead (as promised), 2 hours, 11:00 to 13:00 Eastern (17:00 to 19:00 Lagos). Pitched how we get results: Day 60 target 15 conversations + 3 booked calls.
+- 23 Dec: 45 min Google Meet call done (read from full Fireflies transcript).
+  - TIMELINE CHANGE: Human Touch Solutions starts around May, aggressive in June. The 4 Jan Day 1 start is NOT confirmed. Vision: about 6 months together first, then 6 more on Human Touch Solutions.
+  - Until then: learn AI, make videos (3D, cartoon, avatar), be "Mr. Joe digitally", think about redoing his LinkedIn. TikTok topics: relationships, purpose, best version of self, his book (out 11 Jan) and coaching.
+  - Pay: co-founder and client will set a budget, pay per completed direction. He asked Abdulwasiu to think about a price. No amount agreed.
+  - He offers a computer (Mac, about 2022) and paid AI tools. Always allow him 48 hours to reply. Co-founder prefers email, he prefers calls. She will test Abdulwasiu.
+  - He owes: bullet points of what he wants, prompts and material, computer photos and specs.
+  - Abdulwasiu promised: portfolio, shipping instructions by email, keep learning, test the lead system, better workstation.
+  - Email DRAFT saved with portfolio PDF and resume. Not sent yet.

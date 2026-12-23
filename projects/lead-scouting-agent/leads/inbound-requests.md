@@ -64,3 +64,5 @@ Market is thin and small today. Best 3 of 10 recent verified payment jobs:
 - appointment@mydentalcare.com bounced (recipient unknown) 2026-12-21. Do not retry that address.
 - frontdesk@lincolncityfamilydental.com auto reply: closed until 2026-12-29.
 - info@lakesidedentalpractice.co.uk asked to be removed from the mailing list 2026-12-22. Never email again.
+- info@ochubadental.com replied "Not interested" 2026-12-23. Never email again.
+- contact@cathedraldentaltruro.com asked to be removed from the mailing list 2026-12-23. Never email again.

@@ -70,3 +70,4 @@
   - He owes: bullet points of what he wants, prompts and material, computer photos and specs.
   - Abdulwasiu promised: portfolio, shipping instructions by email, keep learning, test the lead system, better workstation.
   - Email DRAFT saved with portfolio PDF and resume. Not sent yet.
+- 23 Dec (later): thank you email SENT with portfolio and resume. Made a 25 second 3D TikTok sample. Reply with the sample saved as a draft, waiting for Abdulwasiu to approve.

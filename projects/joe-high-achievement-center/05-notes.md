@@ -1,5 +1,7 @@
 # Notes: joe-high-achievement-center
 
+> **Moved on 24 Dec 2026.** This project now lives in its own private repository, `human-touch-solutions`. Start new chats there. The notes below are old and no longer updated.
+
 ## Timeline
 - 2026-04-28: Joe booked a call. First call held. Fireflies summary: website redesign about $2,000, shift to leadership coaching for corporate clients, flexible payment for international clients, Joe offered a secondhand laptop plus cash help and said he would connect Abdulwasiu to clients later. Abdulwasiu sent preview site (760-mindset-transfor.vibepreview.com). Joe: "im on it".
 - 2026-04-29: Abdulwasiu said laptop shipping to Nigeria has complications and cost, asked for another call.

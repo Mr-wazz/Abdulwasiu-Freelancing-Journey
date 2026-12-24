@@ -1,7 +1,7 @@
 # Abdulwasiu Freelancing Journey: Operating Rules
 
 ## Who I work for
-Abdulwasiu, freelance web developer in Lagos. Company: Fiverpulse.
+Abdulwasiu, freelance web developer. Company: Fiverpulse.
 Services: GoHighLevel (GHL) automation and funnels, Base44 apps, WordPress/Elementor, Capacitor mobile apps (Play Store and App Store), no-code and AI builds.
 Clients come from Fiverr, Upwork, Google Maps scouting, direct outreach.
 Goal: move from cheap gigs to value based pricing. Target $5,000+ per project. Think like a founder. Solve the real business problem, not just the task.

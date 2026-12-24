@@ -239,3 +239,5 @@ Upsell is now mentioned softly in every Leah message so she is aware.
 - 24 Dec: FREE TRIAL ADDED (user OK'd). ASC, Annual plan (YearlySubscription), billing plan "1 Year Upfront": introductory offer, Free for the first 3 days, 24 Dec 2026, no end date, 175 countries. Monthly plan has no offer; no prices changed.
   Paywall code (ftlr-ios-wrapper www/index.html) already handles it: "Free trial included. Renews every year until canceled." and button "Start free trial". It does not say "3 days", and shows it to users who may not be eligible (used a trial before): improve in the next app update. NOT yet seen on a real device.
   Annual plan also has a "Monthly with a 12-Month Commitment" billing option on in ASC. No trial on it. Not touched.
+- 24 Dec (later): Leah APPROVED reel v2. Not posted yet (planned 23 Dec, overdue). Tracker also shows Mon 21, Tue 22 posts and ManyChat as overdue. ManyChat not set up = START comments need manual replies.
+  DATE LABEL MISTAKE in week 1 plan: 26, 27, 28 Dec 2026 are Sat, Sun, Mon (files and tracker say Fri, Sat, Sun). Keep the dates, ignore the day names.
